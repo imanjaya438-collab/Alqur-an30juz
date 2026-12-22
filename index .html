@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101812">
+<title>Al-Qur'an Digital</title>
+<style>
+:root{--bg:#0b110d;--panel:#141e17;--panel2:#1b2920;--text:#f3f5ef;--muted:#aab7aa;--gold:#d6b56d;--line:#29372d;--green:#a8c5a7}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% -10%,#263c2c 0,#0b110d 48%);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+header{position:sticky;top:0;background:#0b110deF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px);z-index:5}
+nav{max-width:1080px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:.08em;color:var(--gold)}nav a{color:var(--muted);text-decoration:none;margin-left:14px;font-size:.92rem}nav a:hover{color:var(--gold)}
+main{max-width:1080px;margin:auto;padding:32px 20px 70px}.hero{text-align:center;padding:52px 18px 36px}.bismillah{font-size:2rem;color:var(--gold);margin-bottom:14px}.eyebrow{color:var(--green);letter-spacing:.12em;text-transform:uppercase;font-size:.78rem}.hero h1{font-size:clamp(2rem,6vw,3.5rem);line-height:1.1;margin:10px 0}.hero p{max-width:680px;margin:16px auto;color:var(--muted)}.btn{display:inline-block;background:var(--gold);color:#172017;padding:11px 18px;border-radius:12px;text-decoration:none;font-weight:700;margin:7px}.btn.secondary{background:var(--panel2);color:var(--text);border:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0 42px}.stat,.card,.quote,.panel{background:linear-gradient(145deg,var(--panel),#101812);border:1px solid var(--line);border-radius:18px;padding:20px}.stat strong{display:block;color:var(--gold);font-size:1.8rem}.stat span,.muted{color:var(--muted)}section{margin:36px 0}h2{font-size:1.55rem;margin:0 0 8px}h3{margin:0 0 6px}.section-intro{color:var(--muted);margin:0 0 18px}.quote{text-align:center}.arabic{font-family:"Times New Roman",serif;font-size:2rem;line-height:1.9;color:#f3e4bc;direction:rtl}.translation{max-width:760px;margin:8px auto;color:#d9e1d7}.surahs,.qaris,.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.card{display:block;color:inherit;text-decoration:none;transition:.2s}.card:hover{border-color:var(--gold);transform:translateY(-2px)}.card small{color:var(--muted)}.number{color:var(--gold);font-weight:800;margin-right:8px}.pill{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:4px 10px;color:var(--green);font-size:.8rem;margin-top:8px}
+footer{border-top:1px solid var(--line);padding:24px 20px;color:var(--muted);text-align:center}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}.surahs,.qaris,.tools{grid-template-columns:1fr 1fr}nav a{margin:0 8px 0 0}}@media(max-width:440px){.surahs,.qaris,.tools{grid-template-columns:1fr}.hero{padding-top:35px}}
+</style>
+</head>
+<body>
+<header><nav><div class="brand">AL-QUR'AN DIGITAL</div><div><a href="#beranda">Beranda</a><a href="#surah">Surah</a><a href="#juz">Juz</a><a href="#murottal">Murottal</a><a href="#fitur">Fitur</a></div></nav></header>
+<main id="beranda">
+<section class="hero">
+<div class="eyebrow">Al-Qur'an Digital · 30 Juz</div>
+<div class="bismillah">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
+<h1>Al-Qur'an Digital</h1>
+<p>Teks Utsmani, terjemahan Bahasa Indonesia, dan murottal enam qari pilihan. Ruang tenang untuk membaca, mendengarkan, dan merenungkan Al-Qur'an.</p>
+<a class="btn" href="#surah">Mulai Membaca</a><a class="btn secondary" href="#murottal">Dengarkan Murottal</a>
+</section>
+<div class="stats">
+<div class="stat"><strong>30</strong><span>Juz</span></div><div class="stat"><strong>114</strong><span>Surah</span></div><div class="stat"><strong>6.236</strong><span>Ayat</span></div><div class="stat"><strong>6</strong><span>Qari</span></div>
+</div>
+<section><h2>Ayat Pilihan Hari Ini</h2><div class="quote"><div class="arabic">وَلَا تَهِنُوا۟ وَلَا تَحْزَنُوا۟ وَأَنتُمُ ٱلْأَعْلَوْنَ إِن كُنتُم مُّؤْمِنِينَ</div><p class="translation">Janganlah kamu bersikap lemah, dan janganlah (pula) kamu bersedih hati, padahal kamulah orang-orang yang paling tinggi (derajatnya), jika kamu orang-orang yang beriman.</p><small class="muted">QS. Ali 'Imran · 139</small></div></section>
+<section id="surah"><h2>Surah yang Sering Dibaca</h2><p class="section-intro">Pilih surah untuk mulai membaca.</p><div class="surahs">
+<a class="card" href="https://alquran.cloud/surah/1" target="_blank"><span class="number">01</span><b>Al-Fatihah</b><br><small>Makkiyah · 7 ayat</small><div class="arabic">الفاتحة</div></a>
+<a class="card" href="https://alquran.cloud/surah/2" target="_blank"><span class="number">02</span><b>Al-Baqarah</b><br><small>Madaniyah · 286 ayat</small><div class="arabic">البقرة</div></a>
+<a class="card" href="https://alquran.cloud/surah/18" target="_blank"><span class="number">18</span><b>Al-Kahfi</b><br><small>Makkiyah · 110 ayat</small><div class="arabic">الكهف</div></a>
+<a class="card" href="https://alquran.cloud/surah/36" target="_blank"><span class="number">36</span><b>Yasin</b><br><small>Makkiyah · 83 ayat</small><div class="arabic">يس</div></a>
+<a class="card" href="https://alquran.cloud/surah/55" target="_blank"><span class="number">55</span><b>Ar-Rahman</b><br><small>Madaniyah · 78 ayat</small><div class="arabic">الرحمن</div></a>
+<a class="card" href="https://alquran.cloud/surah/112" target="_blank"><span class="number">112</span><b>Al-Ikhlas</b><br><small>Makkiyah · 4 ayat</small><div class="arabic">الإخلاص</div></a>
+</div></section>
+<section id="juz"><h2>Daftar 30 Juz</h2><p class="section-intro">Telusuri Al-Qur'an berdasarkan pembagian juz.</p><div class="panel"><p>Daftar juz lengkap tersedia melalui layanan Al-Qur'an Cloud.</p><a class="btn" href="https://alquran.cloud/" target="_blank">Buka Al-Qur'an Cloud</a></div></section>
+<section id="murottal"><h2>Enam Qari Pilihan</h2><p class="section-intro">Buka koleksi murottal dari qari pilihan.</p><div class="qaris">
+<div class="card"><b>Syaikh Abdurrahman As-Sudais</b><br><small>عبدالرحمن السديس</small></div><div class="card"><b>Syaikh Saud Asy-Syuraim</b><br><small>سعود الشريم</small></div><div class="card"><b>Syaikh Maher Al Muaiqly</b><br><small>ماهر المعيقلي</small></div><div class="card"><b>Syaikh Yasser Al-Dosari</b><br><small>ياسر الدوسري</small></div><div class="card"><b>Syaikh Bandar Baleelah</b><br><small>بندر بليلة</small></div><div class="card"><b>Syaikh Abdullah Awad Al-Juhany</b><br><small>عبدالله عواد الجهني</small></div>
+</div><p class="muted">Audio murottal interaktif dari aplikasi Base44 asli belum ikut tersalin dalam file statis ini.</p></section>
+<section id="fitur"><h2>Perangkat Pendamping</h2><p class="section-intro">Fitur untuk mendukung rutinitas tilawah dan zikir.</p><div class="tools">
+<div class="card"><h3>🔖 Bookmark</h3><small>Simpan ayat pilihan untuk dibuka kembali.</small></div><div class="card"><h3>📖 Terakhir Dibaca</h3><small>Lanjutkan bacaan dari bagian terakhir.</small></div><div class="card"><h3>📿 Tasbih Digital</h3><small>Penghitung zikir dengan target 33, 99, atau bebas.</small></div>
+</div></section>
+</main>
+<footer>Al-Qur'an Digital · Teks & terjemahan dapat diakses melalui AlQuran Cloud API.<br>Versi HTML statis yang disusun dari tampilan publik website.</footer>
+</body></html>
